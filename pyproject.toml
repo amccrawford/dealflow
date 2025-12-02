@@ -1,0 +1,13 @@
+[project]
+name = "mondayinterrogator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ddgs>=9.9.2",
+    "duckduckgo-search>=8.1.1",
+    "python-dotenv",
+    "requests",
+    "tenacity>=9.1.2",
+]

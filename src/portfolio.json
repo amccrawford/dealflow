@@ -1,0 +1,200 @@
+[
+  {
+    "company": "Trogenix",
+    "description": "A pioneering biotech company dedicated to developing innovative cancer therapies.",
+    "additional_info": {
+      "investor_round": "Series A (~£70 m / $95 m)",
+      "calculus_investment": "£1 m as part of Series A.",
+      "lead_programmes": ["glioblastoma multiforme", "colorectal cancer liver metastases"],
+      "platform": "Odysseus® platform (Synthetic Super Enhancers)"
+    }
+  },
+  {
+    "company": "Ensilitech",
+    "description": "Has developed a patent-protected platform, known as Ensilication®, that stabilises biological molecules like vaccines, antibodies, enzymes, and genetic materials, by encasing them in a silica shell.",
+    "additional_info": {}
+  },
+  {
+    "company": "Booked it",
+    "description": "The leading provider of advanced booking, marketing, CRM, and loyalty solutions.",
+    "additional_info": {
+      "calculus_investment": "£2.5 m investment from Calculus Capital (Apr 2025)",
+      "target": "Aim for £1 billion in bookings."
+    }
+  },
+  {
+    "company": "Smartr365",
+    "description": "Operates an end-to-end mortgage and protection platform.",
+    "additional_info": {}
+  },
+  {
+    "company": "WorkL",
+    "description": "The home of the World’s Happiest Workplace List and the UK’s largest job marketplace.",
+    "additional_info": {}
+  },
+  {
+    "company": "Tagomics",
+    "description": "Harnessing the power of multi-omics to transform genomic medicine.",
+    "additional_info": {}
+  },
+  {
+    "company": "Tozaro (formerly MIP Diagnostics)",
+    "description": "A novel affinity reagent company, commercialising various forms of Molecularly Imprinted Polymers.",
+    "additional_info": {}
+  },
+  {
+    "company": "Hinterview",
+    "description": "An award-winning video platform for the recruitment sector.",
+    "additional_info": {}
+  },
+  {
+    "company": "Mo",
+    "description": "An employee engagement platform, helping people build a more meaningful relationship with work.",
+    "additional_info": {}
+  },
+  {
+    "company": "Laverock Therapeutics",
+    "description": "Gene editing induced gene silencing platform.",
+    "additional_info": {}
+  },
+  {
+    "company": "Arctic Shores",
+    "description": "Leading the way to help employers build the diverse, successful workforce of tomorrow.",
+    "additional_info": {}
+  },
+  {
+    "company": "Optalitix",
+    "description": "Adds value to insurers, and other financial institutions, with low-code SaaS products, data analysis and sophisticated AI models.",
+    "additional_info": {}
+  },
+  {
+    "company": "Notify",
+    "description": "Provider of digital workplace safety, wellbeing, environmental and governance compliance services.",
+    "additional_info": {}
+  },
+  {
+    "company": "Riff Raff Entertainment",
+    "description": "Film and television production company founded by BAFTA winning and Academy Award nominated Jude Law.",
+    "additional_info": {}
+  },
+  {
+    "company": "Brouhaha Entertainment",
+    "description": "A production company with an extensive slate of projects.",
+    "additional_info": {}
+  },
+  {
+    "company": "Spectral AI",
+    "description": "Has a 'DeepView' wound imaging system, aims to improve the accuracy and speed at which damaged tissue is identified and treated.",
+    "additional_info": {}
+  },
+  {
+    "company": "Invizius",
+    "description": "A biotechnology company developing treatments to suppress unwanted innate immune responses.",
+    "additional_info": {}
+  },
+  {
+    "company": "eConsult Health",
+    "description": "The leading online consultation provider to the NHS for primary care.",
+    "additional_info": {}
+  },
+  {
+    "company": "Arecor",
+    "description": "A life sciences company focused on developing superior biopharmaceutical products via the application of its patented Arestat™ formulation technology platform.",
+    "additional_info": {}
+  },
+  {
+    "company": "Censo Biotechnologies (Axol Bioscience)",
+    "description": "Supply high quality adult human cells, especially live human neurons, created by stem cell technology, to many of the world’s biggest and best-known pharma companies and research institutions.",
+    "additional_info": {}
+  },
+  {
+    "company": "Home Team Content",
+    "description": "A new TV and film production company.",
+    "additional_info": {}
+  },
+  {
+    "company": "Maven Screen Media",
+    "description": "A leading media and entertainment development and production company, founded by experienced producers Celine Rattray and Trudie Styler.",
+    "additional_info": {}
+  },
+  {
+    "company": "Wazoku",
+    "description": "An idea management company providing a customisable off-the-shelf platform to enterprise customers to manage innovation within an organisation.",
+    "additional_info": {}
+  },
+  {
+    "company": "Rotageek",
+    "description": "Uses cloud-based technology and automatic scheduling to help multi-site businesses manage and schedule staff.",
+    "additional_info": {}
+  },
+  {
+    "company": "Essentia Analytics",
+    "description": "A FinTech company, applying behavioural analytics to help professional asset managers make measurably better decisions.",
+    "additional_info": {}
+  },
+  {
+    "company": "Raindog Films",
+    "description": "A UK-based production company co-founded by Oscar-winning actor Colin Firth and music industry veteran Ged Doherty.",
+    "additional_info": {}
+  },
+  {
+    "company": "IPV",
+    "description": "Provides digital asset management software to the global broadcast industry.",
+    "additional_info": {}
+  },
+  {
+    "company": "Fiscal Technologies",
+    "description": "A world leading provider of forensic financial solutions and services to protect organisational spend.",
+    "additional_info": {}
+  },
+  {
+    "company": "Wonderhood Studios",
+    "description": "The creative business founded by former Channel 4 CEO David Abraham and senior partners from the TV production and advertising sectors.",
+    "additional_info": {}
+  },
+  {
+    "company": "Quai Administration Services Limited",
+    "description": "A digital administration company which provides an integrated, simplified administration platform for the high-volume personal savings industry.",
+    "additional_info": {}
+  },
+  {
+    "company": "Blu Wireless Technology",
+    "description": "Provides the technology required for microchips to process data at very high frequencies, for use in the roll-out of WiGig and 5G networks.",
+    "additional_info": {}
+  },
+  {
+    "company": "C4X Discovery",
+    "description": "A drug discovery and development company.",
+    "additional_info": {}
+  },
+  {
+    "company": "Oxford BioTherapeutics",
+    "description": "A clinical stage oncology company committed to the discovery and development of novel therapies for various cancer types.",
+    "additional_info": {}
+  },
+  {
+    "company": "Weedingtech",
+    "description": "A cleantech company focused on replacing toxic herbicides.",
+    "additional_info": {}
+  },
+  {
+    "company": "Open Energy Market (OEM)",
+    "description": "An online trading platform for energy contracts for medium-large enterprises.",
+    "additional_info": {}
+  },
+  {
+    "company": "Scancell",
+    "description": "Developing novel immunotherapies for the treatment of cancer based on its ImmunoBody and Moditope technology platforms.",
+    "additional_info": {}
+  },
+  {
+    "company": "Grateful",
+    "description": "A gratitude-driven employee engagement and recognition platform that helps organisations build positive culture through structured appreciation, feedback, rewards, and wellbeing tools.",
+    "additional_info": {
+      "calculus_investment": "Not publicly disclosed (seed/early-stage cheque typical of Calculus portfolio).",
+      "sector": "HR Tech / Employee Engagement",
+      "status": "Private"
+    }
+  }
+]
+
